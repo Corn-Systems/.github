@@ -28,9 +28,10 @@ Outside of software, we also make Minecraft modpacks, which live on [Modrinth](h
 
 | Project | What it does | Version | Status |
 |---|---|---|---|
-| [Win11 Optimizer](https://github.com/Corn-Systems/win11op) | Debloat and tune Windows 11 in one click | v1.5.2 | Released |
-| [CornDownloader](https://github.com/Corn-Systems/CornDownloader) | Installs your essential apps on a fresh Windows setup. 177 apps, presets and uninstall | v1.4.0 | Released |
-| [CornWatch](https://github.com/Corn-Systems/CornWatch) | System health dashboard for CPU, GPU, RAM, drives and battery, with an in-game overlay | v0.4.0 | Beta |
+| [Win11 Optimizer](https://github.com/Corn-Systems/win11op) | Debloat and tune Windows 11 in one click | v1.6.0 | Released |
+| [CornDownloader](https://github.com/Corn-Systems/CornDownloader) | Installs your essential apps on a fresh Windows setup. 177 apps, presets and uninstall | v1.4.1 | Released |
+| [CornWatch](https://github.com/Corn-Systems/CornWatch) | System health dashboard for CPU, GPU, RAM, drives and battery, with an in-game overlay | v1.0.0 | Released |
+| [LightsOut](https://github.com/Corn-Systems/LightsOut) | Makes your PC look like it's turned off | Coming soon | In development |
 | [CornClicker](https://github.com/Corn-Systems/CornClicker) | Cross-platform autoclicker for Windows, macOS and Linux | v0.1.0 | In development |
 | [CornTools](https://github.com/Corn-Systems/CornTools) | One launcher to install and manage all the Corn Systems tools | Releasing soon | In development |
 
