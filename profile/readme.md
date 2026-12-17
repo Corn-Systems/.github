@@ -2,7 +2,7 @@
 
 # 🌽 Corn Systems
 
-Free, open source tools for Windows, plus Minecraft modpacks and custom PC builds.
+Free, open-source tools for Windows, plus Minecraft modpacks and custom PC builds.
 
 [![GitHub Org](https://img.shields.io/badge/GitHub-Corn--Systems-yellow?style=flat-square&logo=github)](https://github.com/Corn-Systems)
 [![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
@@ -60,7 +60,13 @@ Software that helps people shouldn't cost them anything, and you should be able 
 
 ## Getting started
 
-The Windows tools target Windows 10 and 11 and are written in C# on .NET. Most of them ship on the Releases page as an installer and a standalone portable `.exe`, so you can just download and run. CornClicker is written in Python and runs on Windows, macOS and Linux. Each repo's README has the details.
+The Windows tools target Windows 10 and 11 and are written in C# on .NET. Most of them ship on the Releases page as an installer and a standalone portable `.exe`, so you can just download and run. CornClicker is written in Python and runs on Windows, macOS, and Linux. Each repo's README has the details.
+
+---
+
+## AI DISCLOSURE:
+
+Most projects (specifically READMEs) have code written by Generative AI run on my local PC. It was by Odysseus, the AI Project made by Odysseus. I use different models and constantly update them, but the ones I use most often are qwen-code and qwen4. Honestly, I am a bit lazy and don't want to write readmes. I learned C# through Claude first, and translated those skills to a local LLM. I always test everything myself first, and any bugs are hand-picked and fixed by yours truly. 
 
 ---
 
